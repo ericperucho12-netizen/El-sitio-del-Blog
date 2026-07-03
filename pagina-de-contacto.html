@@ -1,32 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto - El Sitio del Blog</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta al equipo de El Sitio del Blog - Grupo 1 TIFC2">
+  <title>Contacto - El Sitio del Blog</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-  <footer>
-    <h3>Información del sitio</h3>
 
-    <p><strong>Proyecto:</strong> El Sitio del Blog</p>
-
-    <p><strong>Autores:</strong></p>
+  <nav>
+    <a href="index.html" class="logo">El Blog</a>
     <ul>
-        <li>Andrea</li>
-        <li>Margarita</li>
-        <li>Oscar</li>
-        <li>Perucho</li>
-        <li>Yazmin</li>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+      <li><a href="pagina-de-contacto.html" class="active">Contacto</a></li>
     </ul>
+  </nav>
 
-    <p>
-        <strong>Contacto:</strong>
-        <a href="mailto:contacto@misitio.com">contacto@ch69.com</a>
-    </p>
+  <main>
+    <div class="contact-section">
+      <h1>Contacto</h1>
+      <p>Tienes alguna pregunta, sugerencia o simplemente quieres saludar? Envianos un mensaje.</p>
+
+      <form id="contact-form" onsubmit="handleSubmit(event)">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+
+        <label for="email">Correo electronico</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aqui..." required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+
+      <p id="form-msg" style="margin-top:1rem; color:#1a1a2e; font-weight:600; display:none;">
+        Mensaje enviado. Gracias por escribirnos.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>El Sitio del Blog</strong> &mdash; Proyecto TIFC2 AD-07</p>
+    <ul>
+      <li>Andrea</li>
+      <li>Margarita</li>
+      <li>Oscar</li>
+      <li>Eric</li>
+      <li>Yazmin</li>
+    </ul>
+    <p><a href="mailto:contacto@ch69.com">contacto@ch69.com</a></p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

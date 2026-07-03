@@ -1,46 +1,72 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="El Sitio del Blog - Noticias, tecnologia y cultura por el Grupo 1">
+  <title>Inicio - El Sitio del Blog</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  Hello world
 
-  <!--
-  This script places a badge on your repl's full-browser view back to your repl's cover
-  page. Try various colors for the theme: dark, light, red, orange, yellow, lime, green,
-  teal, blue, blurple, magenta, pink!
-  -->
-  
-  <script src="https://replit.com/public/js/replit-badge-v2.js" theme="dark" position="bottom-right"></script>
-  <footer>
-    <h3>Información del sitio</h3>
-
-    <p><strong>Proyecto:</strong> El Sitio del Blog/p>
-
-    <p><strong>Autores:</strong></p>
+  <nav>
+    <a href="index.html" class="logo">El Blog</a>
     <ul>
-        <li>Andrea</li>
-        <li>Margarita</li>
-        <li>Oscar</li>
-        <li>Perucho</li>
-        <li>Yazmin</li>
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+      <li><a href="pagina-de-contacto.html">Contacto</a></li>
     </ul>
+  </nav>
 
-    <p>
-        <strong>Contacto:</strong>
-        <a href="mailto:contacto@misitio.com">contacto@ch69.com</a>
-    </p>
-</footer>
+  <main>
+    <section class="hero">
+      <h1>Bienvenidos al Blog del Grupo 1</h1>
+      <p>Tecnologia, cultura y curiosidades — escritas por estudiantes, para todos.</p>
+    </section>
 
+    <div class="cards">
 
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" alt="Programacion">
+        <div class="card-body">
+          <h3>Por que aprender a programar cambia tu vida</h3>
+          <p>La programacion no es solo escribir codigo. Es aprender a pensar, resolver problemas y crear cosas que antes solo existian en tu cabeza.</p>
+          <span>3 de julio, 2026</span>
+        </div>
+      </article>
 
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80" alt="Codigo en pantalla">
+        <div class="card-body">
+          <h3>HTML y CSS: los cimientos de la web moderna</h3>
+          <p>Todo sitio web que visitas, desde redes sociales hasta tiendas en linea, comienza con estas dos tecnologias fundamentales.</p>
+          <span>3 de julio, 2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="Trabajo en equipo">
+        <div class="card-body">
+          <h3>Trabajar en equipo con Git y GitHub</h3>
+          <p>Git no es solo para guardar codigo. Es la herramienta que permite a equipos completos colaborar sin pisarse el trabajo.</p>
+          <span>3 de julio, 2026</span>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>El Sitio del Blog</strong> &mdash; Proyecto TIFC2 AD-07</p>
+    <ul>
+      <li>Andrea</li>
+      <li>Margarita</li>
+      <li>Oscar</li>
+      <li>Eric</li>
+      <li>Yazmin</li>
+    </ul>
+    <p><a href="mailto:contacto@ch69.com">contacto@ch69.com</a></p>
+  </footer>
 
 </body>
-
 </html>
